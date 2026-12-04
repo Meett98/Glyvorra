@@ -11,6 +11,8 @@ interface RawProduct {
   description: string;
   images: string[];
   available: boolean;
+  bestseller?: boolean;
+  newArrival?: boolean;
 }
 
 const toSlug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -29,7 +31,8 @@ const toProduct = (raw: RawProduct): Product => {
     images: raw.images,
     availability: raw.available ? "in-stock" : "out-of-stock",
     featured: false,
-    newArrival: true,
+    newArrival: raw.newArrival ?? false,
+    bestseller: raw.bestseller,
   };
 };
 

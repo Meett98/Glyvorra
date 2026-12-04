@@ -55,7 +55,16 @@ export default function ProductDetail() {
               eager
               className={`!h-auto !w-auto max-h-[calc(100svh-18rem)] max-w-full !object-contain transition-transform duration-500 ease-out ${soldOut ? "opacity-60 grayscale-[40%]" : ""}`}
             />
-            {soldOut && <span className="absolute left-3 top-3 bg-ink/85 px-3 py-1.5 text-[11px] uppercase tracking-[0.2em] text-white">Out of stock</span>}
+            <div className="absolute left-3 top-3 flex flex-col items-start gap-1.5">
+              {soldOut ? (
+                <span className="bg-ink/85 px-3 py-1.5 text-[11px] uppercase tracking-[0.2em] text-white">SOLD OUT</span>
+              ) : (
+                <>
+                  {product.bestseller && <span className="bg-gold px-3 py-1.5 text-[11px] uppercase tracking-[0.2em] text-white">BESTSELLER</span>}
+                  {product.newArrival && <span className="bg-ivory/90 px-3 py-1.5 text-[11px] uppercase tracking-[0.2em] text-gold">New</span>}
+                </>
+              )}
+            </div>
             {zoom && (
               <div
                 className="pointer-events-none absolute inset-0 hidden bg-no-repeat sm:block"

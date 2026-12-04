@@ -20,8 +20,16 @@ export default function ProductCard({ product }: { product: Product }) {
           {hover && (
             <Img src={hover} alt="" width={700} className={`absolute inset-0 opacity-0 transition-opacity duration-1000 ${soldOut ? "group-hover:opacity-60" : "group-hover:opacity-100"}`} />
           )}
-          {product.newArrival && !soldOut && <span className="absolute left-3 top-3 bg-ivory/90 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-gold">New</span>}
-          {soldOut && <span className="absolute left-3 top-3 bg-ink/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-white">Out of stock</span>}
+          <div className="absolute left-3 top-3 flex flex-col items-start gap-1.5">
+            {soldOut ? (
+              <span className="bg-ink/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-white">SOLD OUT</span>
+            ) : (
+              <>
+                {product.bestseller && <span className="bg-gold px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-white">BESTSELLER</span>}
+                {product.newArrival && <span className="bg-ivory/90 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-gold">New</span>}
+              </>
+            )}
+          </div>
           <span className="absolute inset-x-0 bottom-0 translate-y-full bg-ivory/90 py-2.5 text-center text-[11px] uppercase tracking-[0.22em] transition-transform duration-700 group-hover:translate-y-0">
             Quick view
           </span>

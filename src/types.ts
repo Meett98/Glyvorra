@@ -27,5 +27,6 @@ export interface Product {
   availability: Availability;
   featured: boolean;
   newArrival: boolean;
+  bestseller?: boolean;
   details?: { label: string; value: string }[];
 }

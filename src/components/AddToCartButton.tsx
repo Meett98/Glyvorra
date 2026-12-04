@@ -14,7 +14,7 @@ export default function AddToCartButton({ product, className = "", compact = fal
       className={`btn-line ${compact ? "!px-3 !py-3 !text-[11px]" : ""} ${disabled ? "cursor-not-allowed opacity-50" : ""} ${className}`}
     >
       <ShoppingBag size={16} strokeWidth={1.6} />
-      {disabled ? "Out of stock" : "Add to cart"}
+      {disabled ? "SOLD OUT" : "Add to cart"}
     </button>
   );
 }

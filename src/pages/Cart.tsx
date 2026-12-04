@@ -37,7 +37,7 @@ export default function Cart() {
                   <div>
                     <Link to={`/product/${product.slug}`} className="font-serif text-xl hover:text-gold">{product.name}</Link>
                     <p className="mt-1 text-sm text-muted">{formatPrice(product.price)} each</p>
-                    {product.availability === "out-of-stock" && <p className="mt-1 text-xs text-red-700">Currently out of stock</p>}
+                    {product.availability === "out-of-stock" && <p className="mt-1 text-xs text-red-700">Currently unavailable</p>}
                   </div>
                   <div className="flex items-center justify-between gap-5 sm:justify-end">
                     <div className="inline-flex items-center border border-ink/20">
@@ -89,7 +89,7 @@ export default function Cart() {
             >
               Order on WhatsApp
             </a>
-            {hasOutOfStockItem && <p className="mt-3 text-xs text-muted">Remove out-of-stock items to continue.</p>}
+            {hasOutOfStockItem && <p className="mt-3 text-xs text-muted">Remove unavailable products to continue.</p>}
             <Link to="/shop" className="btn-line mt-3 w-full">Continue shopping</Link>
           </aside>
         </div>

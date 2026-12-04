@@ -1,5 +1,19 @@
 [
   {
+    "id": "GLY034",
+    "name": "Emerald Daisy Studs 🌸",
+    "category": "Earrings",
+    "price": 549,
+    "originalPrice": 799,
+    "description": "Add a touch of floral elegance to your everyday style. These beautiful golden flower studs, featuring a rich emerald-green centre stone, bring together a charming design and timeless sophistication. Perfect for elevating both everyday outfits and special occasions.\n\nElegant floral design\nBeautiful emerald-green centre stone\nLightweight and stylish\nPerfect for everyday & occasion wear",
+    "images": [
+      "/products/earrings/Golden Green Gemstone Flower Earrings.webp",
+      "/products/earrings/Elegant Gold Flower Earring Portrait.webp"
+    ],
+    "available": true,
+    "newArrival": true
+  },
+  {
     "id": "GLY011",
     "name": "Double Layer Evil Eye Necklace",
     "category": "Necklaces",
@@ -9,7 +23,8 @@
     "images": [
       "/products/necklace/Double Layer Evil Eye Necklace_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "newArrival": true
   },
   {
     "id": "GLY016",
@@ -22,7 +37,8 @@
       "/products/earrings/Golden Heart Drop Earrings_2_converted.webp",
       "/products/earrings/Golden Heart Drop Earrings_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "bestseller": true
   },
   {
     "id": "GLY005",
@@ -35,7 +51,8 @@
       "/products/necklace/Golden Heart Knot Necklace_converted.webp",
       "/products/necklace/Golden Heart Knot Necklace_2_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "bestseller": true
   },
   {
     "id": "GLY006",
@@ -60,7 +77,8 @@
       "/products/bracelet/Emerald Vine Bracelet_1_converted.webp",
       "/products/bracelet/Emerald Vine Bracelet_2_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "bestseller": true
   },
   {
     "id": "GLY002",
@@ -135,7 +153,8 @@
       "/products/necklace/🌸 Flower Garden Necklace_converted.webp",
       "/products/necklace/🌸 Flower Garden Necklace_2_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "newArrival": true
   },
   {
     "id": "GLY010",
@@ -161,7 +180,8 @@
       "/products/necklace/Emerald Heart Glow Necklace_converted.webp",
       "/products/necklace/Emerald Heart Glow Necklace_2_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "newArrival": true
   },
   {
     "id": "GLY013",
@@ -174,7 +194,8 @@
       "/products/bracelet/Golden Butterfly Charm Bracelet_2_converted.webp",
       "/products/bracelet/Golden Butterfly Charm Bracelet_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "bestseller": true
   },
   {
     "id": "GLY014",
@@ -187,7 +208,8 @@
       "/products/kada/Golden Floral Charm Kada_2_converted.webp",
       "/products/kada/Golden Floral Charm Kada_converted.webp"
     ],
-    "available": true
+    "available": true,
+    "newArrival": true
   },
   {
     "id": "GLY015",
@@ -325,7 +347,7 @@
     "images": [
       "/products/bracelet/Golden Charm Cinquefoil Bracelet.webp"
     ],
-    "available": true
+    "available": false
   },
   {
     "id": "GLY027",

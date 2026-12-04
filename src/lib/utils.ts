@@ -7,7 +7,7 @@ export const formatPrice = (price: number | null) =>
 export const availabilityLabel: Record<Availability, string> = {
   "in-stock": "In stock",
   "low-stock": "Few left",
-  "out-of-stock": "Out of stock",
+  "out-of-stock": "Currently unavailable",
   "made-to-order": "Made to order",
 };
 
