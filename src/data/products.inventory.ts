@@ -1,11 +1,12 @@
 import type { Product } from "../types";
 import { categories } from "./categories";
-import rawProducts from "./products.json";
+import productManifest from "./products.json";
 
 interface RawProduct {
   id: string;
   name: string;
   category: string;
+  displayOrder: number;
   price: number | null;
   originalPrice?: number | null;
   description: string;
@@ -15,11 +16,16 @@ interface RawProduct {
   newArrival?: boolean;
 }
 
+const categoryProductFiles = import.meta.glob<RawProduct[]>("./products/*.json", {
+  eager: true,
+  import: "default",
+});
+
 const toSlug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const toProduct = (raw: RawProduct): Product => {
   const category = categories.find((c) => c.name.toLowerCase() === raw.category.toLowerCase());
-  if (!category) throw new Error(`products.json: unknown category "${raw.category}" on ${raw.id}`);
+  if (!category) throw new Error(`Product category JSON: unknown category "${raw.category}" on ${raw.id}`);
   return {
     id: raw.id,
     slug: toSlug(raw.name),
@@ -37,7 +43,16 @@ const toProduct = (raw: RawProduct): Product => {
 };
 
 /**
- * ACTUAL INVENTORY – edit src/data/products.json.
- * Leave that file as [] to show sample products (see products.sample.ts).
+ * ACTUAL INVENTORY – edit the category JSON files in src/data/products/.
+ * Register category files in src/data/products.json.
  */
-export const inventory: Product[] = (rawProducts as RawProduct[]).map(toProduct);
+const rawProducts = productManifest.categories.flatMap(({ name, file }) => {
+  const categoryProducts = categoryProductFiles[file];
+  if (!categoryProducts) throw new Error(`products.json: category file "${file}" was not found`);
+  if (categoryProducts.some((product) => product.category !== name)) {
+    throw new Error(`products.json: category file "${file}" contains a product outside "${name}"`);
+  }
+  return categoryProducts;
+}).sort((a, b) => a.displayOrder - b.displayOrder);
+
+export const inventory: Product[] = rawProducts.map(toProduct);

@@ -15,14 +15,17 @@ if (!origin) throw new Error("VITE_SITE_URL must be set (.env or host environmen
 const base = (loadEnv("production", root, "VITE_").VITE_BASE_PATH || "/").replace(/\/$/, "");
 const siteName = "GLYVORRA";
 const homeTitle = siteSource.match(/homeTitle:\s*"([^"]+)"/)?.[1] ?? siteName;
-const products = JSON.parse(await readFile(path.join(root, "src/data/products.json"), "utf8"));
+const productManifest = JSON.parse(await readFile(path.join(root, "src/data/products.json"), "utf8"));
+const products = (await Promise.all(productManifest.categories.map(async ({ file }) =>
+  JSON.parse(await readFile(path.join(root, "src/data", file), "utf8"))
+))).flat().filter((product) => product.available !== false).sort((a, b) => a.displayOrder - b.displayOrder);
 
 const esc = (text) => text.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const toSlug = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const absolute = (src) => (/^https?:/.test(src) ? src : `${origin}${encodeURI(`${base}${src}`)}`);
 
 function productDescription(description, name) {
-  const text = description.replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F•]/gu, "").replace(/\s+/g, " ").trim();
+  const text = description.replace(/\*\*/g, "").replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F•]/gu, "").replace(/\s+/g, " ").trim();
   const summary = text.length > 100 ? `${text.slice(0, 97).replace(/\s+\S*$/, "")}…` : text;
   return `${name} – ${summary} Shop at ${siteName}.`.slice(0, 200);
 }
@@ -45,7 +48,7 @@ const productRoutes = products.map((p) => {
     "@type": "Product",
     name: p.name,
     sku: p.id,
-    description: p.description.replace(/\s+/g, " ").trim(),
+    description: p.description.replace(/\*\*/g, "").replace(/\s+/g, " ").trim(),
     image: p.images.map(absolute),
     brand: { "@type": "Brand", name: siteName },
     category: p.category,

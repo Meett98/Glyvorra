@@ -1,0 +1,105 @@
+[
+  {
+    "id": "GLY014",
+    "name": "Floral Charm Kada",
+    "category": "Bangles & Kadas",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "Add a touch of timeless elegance to your jewellery collection with our Golden Floral Halo Kada. ✨\nFeaturing a delicate floral design with a pearl-like centre, a crystal-studded circular motif, and a beautiful golden finish, this kada is perfect for elevating both everyday outfits and special occasion looks.\n💛 Elegant floral detailing\n✨ Crystal accents with a pearl-like centre\n🌸 Stylish and feminine design\n🤍 Perfect for gifting and occasion wear",
+    "images": [
+      "/products/kada/Golden Floral Charm Kada_2_converted.webp",
+      "/products/kada/Golden Floral Charm Kada_converted.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 17
+  },
+  {
+    "id": "GLY019",
+    "name": "Solara Crystal Kada",
+    "category": "Bangles & Kadas",
+    "price": 499,
+    "originalPrice": 899,
+    "description": "A sleek golden kada featuring a beautifully placed clear crystal at the centre, finished with a refined gold setting. Its minimal yet elegant design makes it perfect for everyday styling as well as dinners, celebrations and special occasions.\nLightweight • Elegant • Easy to Style\nA timeless piece for a subtle touch of sparkle. ✨",
+    "images": [
+      "/products/kada/Solara Crystal Kada_converted.webp",
+      "/products/kada/Solara Crystal Kada_2_converted.webp"
+    ],
+    "available": false,
+    "displayOrder": 20
+  },
+  {
+    "id": "GLY035",
+    "name": "Hearstones Crystal Kada",
+    "category": "Bangles & Kadas",
+    "price": 599,
+    "originalPrice": 749,
+    "description": "Add a touch of timeless elegance to your everyday style with the Golden Crystal Wave Kada.\n\nFeaturing a beautiful flowing wave design adorned with delicate teardrop-shaped sparkling stones, this kada brings together modern sophistication and graceful detailing. Its rich golden finish and intricate craftsmanship make it perfect for everyday styling, festive occasions, and special moments.\nA statement piece that adds effortless charm to every outfit.\n\n**Size:** Small",
+    "images": [
+      "/products/kada/Heartstones Crystal Kada.webp",
+      "/products/kada/Heartstones Crystal Kada_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 35
+  },
+  {
+    "id": "GLY036",
+    "name": "Starvelle Kada",
+    "category": "Bangles & Kadas",
+    "price": 599,
+    "originalPrice": 749,
+    "description": "Make a graceful statement with the Starvelle Kada, designed to bring timeless charm to your jewellery collection.\n\nFeaturing a delicate star-inspired centre motif, surrounded by sparkling round stones and an intricate leaf-pattern link design, this kada blends elegance with a unique contemporary touch. Its refined detailing makes it perfect for everyday styling, festive occasions, and special moments.\nA beautiful accessory to add effortless sophistication to any outfit.\n\n**Size:** Small",
+    "images": [
+      "/products/kada/Starvelle Kada.webp",
+      "/products/kada/Starvelle Kada_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 36
+  },
+  {
+    "id": "GLY037",
+    "name": "Golden Radiance Crystal Tennis Kada",
+    "category": "Bangles & Kadas",
+    "price": 599,
+    "originalPrice": 749,
+    "description": "Add timeless elegance to your jewellery collection with the **Golden Radiance Crystal Tennis Kada**. Featuring a sleek gold-tone finish and a beautiful row of round, sparkling crystal stones set in delicate circular bezels, this kada brings a refined and graceful touch to your look. Its elegant design makes it perfect for festive occasions, parties, special outings, and everyday styling.\n\n\n**Size:** Small",
+    "images": [
+      "/products/kada/Golden Radiance Crystal Tennis Kada.webp",
+      "/products/kada/Golden Radiance Crystal Tennis Kada_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 37
+  },
+  {
+    "id": "GLY038",
+    "name": "Infinity Élance Kada",
+    "category": "Bangles & Kadas",
+    "price": 599,
+    "originalPrice": 749,
+    "description": "Elevate your style with the **Infinity Élance Kada**, a stunning blend of elegance and modern design. Featuring a beautifully crafted infinity-inspired centerpiece adorned with delicate sparkling stones, this gold-tone kada is complemented by intricate detailing and subtle black accents along its band. The graceful design adds a touch of sophistication to every look, making it perfect for festive occasions, celebrations, parties and elegant everyday wear.\n\nA timeless expression of charm, designed to make every moment special.\n\n**Size:** Small",
+    "images": [
+      "/products/kada/Infinity Élance Kada.webp",
+      "/products/kada/Infinity Élance Kada_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 38
+  },
+  {
+    "id": "GLY039",
+    "name": "Golden Heart Luxe Kada",
+    "category": "Bangles & Kadas",
+    "price": 599,
+    "originalPrice": 749,
+    "description": "Add a touch of elegance and charm to your style with our **Golden Heart Luxe Kada**. Featuring three beautifully crafted heart motifs, this stunning kada combines a radiant gold-tone finish, elegant black enamel detailing, and sparkling crystal embellishments.\n\nDesigned to make every moment special, its unique heart-inspired design blends modern sophistication with timeless elegance. Perfect for festive occasions, parties, and everyday styling.\n**Details:**\n- Premium gold-tone finish\n- Three elegant heart-shaped motifs\n- Beautiful black enamel detailing\n- Sparkling crystal stone embellishments\n- Perfect for ethnic and western outfits\n\n**Style:** Elegant | Classy | Statement Jewellery\n\n**Size:** Small",
+    "images": [
+      "/products/kada/Golden Heart Luxe Kada.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 39
+  }
+]

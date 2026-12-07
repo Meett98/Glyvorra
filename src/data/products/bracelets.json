@@ -1,0 +1,138 @@
+[
+  {
+    "id": "GLY006",
+    "name": "Pastel Rainbow Crystal Beaded Bracelet",
+    "category": "Bracelets",
+    "price": 449,
+    "originalPrice": 699,
+    "description": "A delicate and elegant bracelet featuring a beautiful mix of pastel pink, lavender, mint green, aqua blue and soft yellow beads, paired with premium-look gold-tone accents and chain detailing. The soft colour palette gives it a feminine, dreamy and versatile appeal—perfect for everyday wear, gifting, or adding a subtle pop of colour to your outfit. 💕✨\nDetails:\n• Pastel multicolour bead design\n• Gold-tone spacer beads & chain\n• Adjustable extension chain\n• Secure lobster clasp\n• Lightweight & comfortable\n• Perfect for casual, festive & gifting occasions\n\n✨ Add a touch of pastel elegance to your wrist!",
+    "images": [
+      "/products/bracelet/Pastel Rainbow Crystal Beaded Bracelet_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 6
+  },
+  {
+    "id": "GLY001",
+    "name": "Emerald Vine Bracelet",
+    "category": "Bracelets",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "A graceful blend of golden vine detailing and rich emerald-green gemstones, finished with a statement butterfly-inspired centerpiece. 💚✨\nDesigned with delicate leaf accents and intricate gemstone details, this bracelet brings an effortless touch of elegance, charm & luxury to every look.",
+    "images": [
+      "/products/bracelet/Emerald Vine Bracelet_1_converted.webp",
+      "/products/bracelet/Emerald Vine Bracelet_2_converted.webp"
+    ],
+    "available": true,
+    "bestseller": true,
+    "displayOrder": 7
+  },
+  {
+    "id": "GLY002",
+    "name": "Purple Tulip Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "originalPrice": 699,
+    "description": "A delicate and elegant bracelet featuring rich purple gemstones beautifully arranged along a graceful vine-inspired design. Accented with shimmering leaf-shaped stones, this bracelet adds a sophisticated pop of colour while keeping the look effortlessly feminine.\n✨ Details:\n• Design: Tulip-inspired floral vine\n• Colour: Deep Purple & Lavender\n• Finish: Elegant silver-tone",
+    "images": [
+      "/products/bracelet/Purple_Tulip_Bracelet_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 8
+  },
+  {
+    "id": "GLY003",
+    "name": "Baby Pink Tulip Vine Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "originalPrice": 699,
+    "description": "A soft and romantic bracelet featuring beautiful baby-pink gemstones set along an elegant flowing vine design. Delicate leaf-shaped accents add extra sparkle, making it a graceful choice for a subtle yet luxurious look.\n✨ Details:\n• Design: Tulip-inspired floral vine\n• Colour: Baby Pink & Soft Blush\n• Finish: Elegant silver-tone\n• Style: Feminine & graceful\n• Perfect for: Everyday wear, gifting & special occasions",
+    "images": [
+      "/products/bracelet/Pink_Tulip_Bracelet_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 9
+  },
+  {
+    "id": "GLY004",
+    "name": "Emerald Green & Gold Charm Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "originalPrice": 699,
+    "description": "A delicate combination of vibrant green beads and a fine gold chain, finished with a textured round gold charm featuring a deep green centre. ✨\nElegant, lightweight and easy to style for everyday looks or special occasions.\nA subtle pop of colour with a timeless golden touch.",
+    "images": [
+      "/products/bracelet/Emerald Green & Gold Charm Bracelet_converted.webp",
+      "/products/bracelet/Emerald Green & Gold Charm Bracelet_2_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 10
+  },
+  {
+    "id": "GLY007",
+    "name": "Rainbow Luxe Tennis Bracelet",
+    "category": "Bracelets",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "Add a burst of vibrant elegance to your wrist! Featuring a spectrum of multi-colored crystals set in a warm gold-tone frame with an adjustable chain closure, this bracelet brings effortless luxury and playfulness to any outfit.   \n💎 Product Details:\nDesign: Multi-Color Gemstone Tennis Bracelet\nStyle: Modern Luxury | Stackable | Daily Wear to Party Wear\n🎁 Ideal For:Everyday glam or stacking with your favorite watches & bangles\nPerfect for Birthday, anniversary, or celebratory gifting",
+    "images": [
+      "/products/bracelet/Rainbow Luxe Tennis Bracelet_2_converted.webp",
+      "/products/bracelet/Rainbow Luxe Tennis Bracelet_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 11
+  },
+  {
+    "id": "GLY008",
+    "name": "🌷 Flower Garden Bracelet",
+    "category": "Bracelets",
+    "price": 549,
+    "originalPrice": 849,
+    "description": "A delicate gold-tone bracelet featuring colourful flower motifs in soft pink, white, green, red and blue, beautifully arranged along a fine chain. ✨\nIts minimal floral design adds a fresh pop of colour while keeping the look elegant and effortless.\nPerfect for everyday wear, gifting or pairing with your favourite outfits.",
+    "images": [
+      "/products/bracelet/Flower Garden Bracelet_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 12
+  },
+  {
+    "id": "GLY013",
+    "name": "Butterfly Charm Bracelet",
+    "category": "Bracelets",
+    "price": 399,
+    "originalPrice": 649,
+    "description": "Delicate golden bracelet featuring multiple butterfly charms paired with sparkling round stone accents along a fine chain. ✨\nLightweight, elegant and perfect for adding a subtle feminine touch to your everyday look or special occasions.\nA beautiful choice for gifting or everyday styling. 🦋",
+    "images": [
+      "/products/bracelet/Golden Butterfly Charm Bracelet_2_converted.webp",
+      "/products/bracelet/Golden Butterfly Charm Bracelet_converted.webp"
+    ],
+    "available": true,
+    "bestseller": true,
+    "displayOrder": 16
+  },
+  {
+    "id": "GLY026",
+    "name": "Golden Charm Cinquefoil Bracelet",
+    "category": "Bracelets",
+    "price": 449,
+    "originalPrice": 599,
+    "description": "A refined gold-tone bracelet featuring complementary quatrefoil charms in alternating sizes. Each charm showcases intricate sunburst detailing with a raised center, creating a beautiful play of texture and dimension along the delicate gold chain. A timeless and elegant design, perfect for adding a sophisticated touch to any look.\n\nDetails:\n• Design: Dual-size floral quatrefoil charms\n• Pattern: Intricate sunburst detailing with raised center accents\n• Finish: Elegant gold-tone\n• Charm Style: Alternating large & small designs\n• Look: Premium • Elegant • Timeless\n• Perfect for: Everyday wear, festive occasions & evening styling",
+    "images": [
+      "/products/bracelet/Golden Charm Cinquefoil Bracelet.webp"
+    ],
+    "available": true,
+    "displayOrder": 27
+  },
+  {
+    "id": "GLY027",
+    "name": "Golden White Cinquefoil Bracelet",
+    "category": "Bracelets",
+    "price": 449,
+    "originalPrice": 599,
+    "description": "A delicate gold-tone bracelet featuring elegant quatrefoil charms accented with smooth white stones, beautifully framed by intricate gold detailing. The combination of luminous white stones and warm gold creates a sophisticated, timeless look that adds a subtle touch of luxury to any outfit.\n\nDetails:\n• Design: White stone quatrefoil charms\n• Stone: Elegant white stone accents\n• Pattern: Detailed gold beaded borders\n• Finish: Premium gold-tone\n• Style: Elegant • Feminine • Timeless\n• Perfect for: Everyday wear, festive occasions & special events",
+    "images": [
+      "/products/bracelet/Golden White Cinquefoil Bracelet.webp"
+    ],
+    "available": true,
+    "displayOrder": 28
+  }
+]

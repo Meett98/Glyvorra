@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { ChevronDown, Search } from "lucide-react";
 import { useSeo } from "../hooks/useSeo";
 import { categories } from "../data/categories";
-import { isSampleData, products } from "../data/products";
+import { products } from "../data/products";
 import ProductCard from "../components/ProductCard";
 import type { Product } from "../types";
 import Reveal from "../components/Reveal";
@@ -48,7 +48,6 @@ export default function Shop() {
       <Reveal className="text-center">
         <p className="eyebrow mb-3">The catalogue</p>
         <h1 className="text-5xl sm:text-6xl">Shop</h1>
-        {isSampleData && <p className="mx-auto mt-3 max-w-md text-xs text-muted">Showing sample products. Add real inventory in src/data/products.inventory.ts.</p>}
       </Reveal>
 
       <div className="mt-10 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">

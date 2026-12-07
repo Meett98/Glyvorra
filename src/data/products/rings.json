@@ -1,0 +1,70 @@
+[
+  {
+    "id": "GLY020",
+    "name": "Celeste Solitaire Adjustable Ring",
+    "category": "Rings",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "A touch of timeless elegance for every occasion. Featuring a sparkling round-cut centre stone with delicate, flowing silver-tone detailing, this ring brings a graceful charm to your everyday style.\n\nDesigned with an adjustable fit for comfortable wear, it's perfect for adding a little sophistication to both everyday outfits and special occasions.\n\nDetails:\nDesign: Solitaire-inspired with elegant curved detailing\nColour: Silver\nStone: Sparkling clear centre stone\nStyle: Minimal & Elegant\nFit: Adjustable\nPerfect for: Daily wear, parties & special occasions",
+    "images": [
+      "./products/rings/Ring1_Celeste_Solitaire.webp",
+      "/products/rings/Ring1_Celeste_Solitaire_2.webp"
+    ],
+    "available": true,
+    "displayOrder": 21
+  },
+  {
+    "id": "GLY021",
+    "name": "Elara Heartline Solitaire Ring ✨",
+    "category": "Rings",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "Make every moment shine with timeless elegance. Featuring a brilliant round-cut centre stone held in a delicate silver-tone setting, complemented by unique heart-inspired detailing on both sides, this ring adds a graceful and sophisticated touch to your look.\n\nIts eye-catching design makes it a beautiful choice for everyday elegance, celebrations and special occasions.\n\nDetails:\nDesign: Solitaire with heart-inspired side detailing\nColour: Silver\nStone: Sparkling clear centre stone\nStyle: Elegant & Statement\nPerfect for: Daily wear, parties & special occasions",
+    "images": [
+      "/products/rings/Ring2_Elara_Heartline.webp"
+    ],
+    "available": true,
+    "displayOrder": 22
+  },
+  {
+    "id": "GLY022",
+    "name": "Aurora Radiance Ring",
+    "category": "Rings",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "A timeless and elegant ring featuring a brilliant round-cut clear centre stone secured in a delicate multi-prong setting. Designed with beautifully intertwined silver-tone band detailing, this ring adds a graceful sparkle and sophisticated charm to your look.\n\nProduct Details:\nDesign: Round solitaire-style statement ring\nStone: Clear, faceted centre stone\nColour: Silver-tone with a clear stone\nStyle: Elegant, classic & feminine\nOccasion: Everyday elegance, parties, date nights & special occasions\nFinish: Polished silver-tone appearance",
+    "images": [
+      "/products/rings/Ring3_Aurora_Radiance.webp",
+      "/products/rings/Ring3_Aurora_Radiance_2.webp"
+    ],
+    "available": true,
+    "displayOrder": 23
+  },
+  {
+    "id": "GLY023",
+    "name": "Amore Heart Crystal Ring",
+    "category": "Rings",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "A beautifully designed ring featuring a sparkling heart-shaped clear centre stone, elegantly framed with a smooth polished silver-tone border. The delicate openwork band adds a modern touch, creating a perfect blend of romance and sophistication. A charming statement piece that adds a graceful sparkle to every look.\n\nProduct Details:\nDesign: Heart-shaped statement ring\nStone: Clear faceted heart-shaped centre stone\nColour: Silver-tone with a clear stone\nStyle: Romantic, elegant & modern\nOccasion: Everyday wear, date nights, parties & special occasions\nFinish: Polished silver-tone appearance",
+    "images": [
+      "/products/rings/Ring4_Amore_Heart_Crystal.webp",
+      "/products/rings/Ring4_Amore_Heart_Crystal_2.webp"
+    ],
+    "available": true,
+    "displayOrder": 24
+  },
+  {
+    "id": "GLY024",
+    "name": "Willow Twist Engagement Ring",
+    "category": "Rings",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "A timeless round-cut clear centre stone, held by six polished prongs and set on a smooth silver-tone band. Delicate leaf-inspired openwork shoulders add a graceful, nature-inspired touch, creating a perfect blend of elegance and charm. A classic solitaire that adds a brilliant sparkle to every look.\n\nProduct Details:\nDesign: Round solitaire ring with leaf-inspired shoulders\nStone: Clear faceted round-cut centre stone\nSetting: Six-prong setting\nColour: Silver-tone with a clear stone\nStyle: Romantic, elegant & timeless\nOccasion: Everyday wear, engagements, anniversaries, parties & special occasions\nFinish: Polished silver-tone appearance",
+    "images": [
+      "/products/rings/Ring5_Willow_Twist_Engagement.webp"
+    ],
+    "available": true,
+    "displayOrder": 25
+  }
+]

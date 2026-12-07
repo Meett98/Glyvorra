@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { useSeo } from "../hooks/useSeo";
-import { isSoldOut, newArrivals, products } from "../data/products";
+import { newArrivals, products } from "../data/products";
 import { imageUrl } from "../lib/utils";
 import ProductCard from "../components/ProductCard";
 import Reveal from "../components/Reveal";
@@ -31,9 +31,8 @@ function SectionHead({ eyebrow, title, to, linkLabel, children }: { eyebrow: str
 export default function Collections() {
   useSeo("Collections", "Explore GLYVORRA collections – gold plated, anti-tarnish rings, earrings, necklaces, bracelets and bangles & kadas.");
 
-  const arrivals = newArrivals().filter((p) => !isSoldOut(p)).slice(0, 5);
-  const bestsellers = products.filter((p) => p.bestseller && !isSoldOut(p)).slice(0, 5);
-  const soldOut = products.filter(isSoldOut);
+  const arrivals = newArrivals().slice(0, 5);
+  const bestsellers = products.filter((p) => p.bestseller).slice(0, 5);
 
   return (
     <>
@@ -56,7 +55,7 @@ export default function Collections() {
           <SectionHead eyebrow="Just in" title="New Arrivals" to="/shop?filter=new" linkLabel="View all">Fresh from the GLYVORRA studio.</SectionHead>
           <div className={productGrid}>
             {arrivals.map((p, i) => (
-              <Reveal key={p.id} delay={i * 0.06} className="h-full"><ProductCard product={p} /></Reveal>
+              <Reveal key={p.id} delay={i * 0.06} className={i === 4 ? "hidden h-full sm:block" : "h-full"}><ProductCard product={p} /></Reveal>
             ))}
           </div>
         </section>
@@ -68,7 +67,7 @@ export default function Collections() {
             <SectionHead eyebrow="Most loved" title="Bestsellers" to="/shop" linkLabel="Shop all">Our customers' favourite pieces.</SectionHead>
             <div className={productGrid}>
               {bestsellers.map((p, i) => (
-                <Reveal key={p.id} delay={i * 0.06} className="h-full"><ProductCard product={p} /></Reveal>
+                <Reveal key={p.id} delay={i * 0.06} className={i === 4 ? "hidden h-full sm:block" : "h-full"}><ProductCard product={p} /></Reveal>
               ))}
             </div>
           </div>
@@ -86,16 +85,6 @@ export default function Collections() {
         </Reveal>
       </section>
 
-      {soldOut.length > 0 && (
-        <section className="container-x py-16">
-          <SectionHead eyebrow="Currently unavailable" title="Sold Out">These pieces have found their homes. Explore them while we plan the next drop.</SectionHead>
-          <div className={productGrid}>
-            {soldOut.map((p, i) => (
-              <Reveal key={p.id} delay={(i % 5) * 0.06} className="h-full"><ProductCard product={p} /></Reveal>
-            ))}
-          </div>
-        </section>
-      )}
     </>
   );
 }

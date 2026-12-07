@@ -12,6 +12,13 @@ import AddToCartButton from "../components/AddToCartButton";
 import WhatsAppButton from "../components/WhatsAppButton";
 import NotFound from "./NotFound";
 
+const renderDescription = (description: string) =>
+  description.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**")
+      ? <strong key={index}>{part.slice(2, -2)}</strong>
+      : part
+  );
+
 export default function ProductDetail() {
   const { slug = "" } = useParams();
   const product = getProduct(slug);
@@ -100,7 +107,7 @@ export default function ProductDetail() {
             )}
           </p>
           <p className={`mt-1 text-sm ${soldOut ? "font-normal uppercase tracking-[0.15em] text-ink" : "text-muted"}`}>{availabilityLabel[product.availability]}</p>
-          <p className="mt-8 whitespace-pre-line leading-relaxed text-muted">{product.description}</p>
+          <p className="mt-8 whitespace-pre-line leading-relaxed text-muted">{renderDescription(product.description)}</p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <AddToCartButton product={product} className="w-full sm:w-auto" />

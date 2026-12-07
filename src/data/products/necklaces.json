@@ -1,0 +1,155 @@
+[
+  {
+    "id": "GLY011",
+    "name": "Double Layer Evil Eye Necklace",
+    "category": "Necklaces",
+    "price": 699,
+    "originalPrice": 999,
+    "description": "Add a touch of elegance and charm to your everyday look with this beautiful golden double-layer necklace, featuring delicate blue evil eye charms. 💙\n• Elegant gold-tone finish\n• Stylish double-layer chain design\n• Beautiful blue evil eye detailing\n• Perfect for everyday wear, outings & special occasions\n• Easy to style with both western and ethnic outfits\n💙 A timeless accessory that blends elegance with a protective charm.",
+    "images": [
+      "/products/necklace/Double Layer Evil Eye Necklace_converted.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 2
+  },
+  {
+    "id": "GLY005",
+    "name": "Heart Knot Necklace",
+    "category": "Necklaces",
+    "price": 449,
+    "originalPrice": 799,
+    "description": "A delicate gold-tone necklace featuring an elegant intertwined heart pendant, symbolizing love and connection. Its sleek design makes it perfect for everyday styling while adding a subtle romantic touch to your look. Lightweight, minimal and effortlessly elegant.\n✨ Perfect for everyday wear & gifting\n✨ Elegant gold-tone finish\n✨ Minimal romantic design",
+    "images": [
+      "/products/necklace/Golden Heart Knot Necklace_converted.webp",
+      "/products/necklace/Golden Heart Knot Necklace_2_converted.webp"
+    ],
+    "available": true,
+    "bestseller": true,
+    "displayOrder": 4
+  },
+  {
+    "id": "GLY009",
+    "name": "Flower Garden Necklace",
+    "category": "Necklaces",
+    "price": 599,
+    "originalPrice": 999,
+    "description": "A delicate gold-tone necklace adorned with charming multicoloured flower motifs in soft pink, white, green, red and blue. ✨\nThe dainty floral detailing adds a playful yet elegant touch, making it perfect for everyday styling, brunch dates and special occasions.\nLightweight, feminine and easy to pair with both western and ethnic looks.",
+    "images": [
+      "/products/necklace/🌸 Flower Garden Necklace_converted.webp",
+      "/products/necklace/🌸 Flower Garden Necklace_2_converted.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 13
+  },
+  {
+    "id": "GLY012",
+    "name": "Emerald Heart Glow Necklace",
+    "category": "Necklaces",
+    "price": 699,
+    "originalPrice": 999,
+    "description": "A delicate green beaded necklace featuring faceted turquoise-green beads, translucent oval accents and elegant gold-tone spacers. Finished with a sparkling heart-shaped crystal pendant for a charming, feminine touch. 💚✨\nPerfect for everyday styling, brunch dates, gifting or adding a subtle pop of colour to your look.\nDetails:\n• Green faceted beaded design\n• Gold-tone detailing\n• Sparkling heart crystal pendant\n• Lightweight & easy to style\n• Perfect for everyday & occasion wear",
+    "images": [
+      "/products/necklace/Emerald Heart Glow Necklace_converted.webp",
+      "/products/necklace/Emerald Heart Glow Necklace_2_converted.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 15
+  },
+  {
+    "id": "GLY025",
+    "name": "Butterfly Cascade Necklace",
+    "category": "Necklaces",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "A delicate and elegant necklace featuring three beautifully detailed butterfly motifs arranged along a fine gold-tone chain, finished with subtle hanging accents. The graceful design adds a feminine and sophisticated touch to both everyday and occasion looks.\n\nDetails:\n• Design: Butterfly\n• Style: Minimal & elegant\n• Finish: Gold-tone\n• Suitable for: Everyday & occasion wear\n• Lightweight and easy to style",
+    "images": [
+      "/products/necklace/Butterfly Cascade Necklace_2_converted.webp",
+      "/products/necklace/Butterfly Cascade Necklace_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 26
+  },
+  {
+    "id": "GLY028",
+    "name": "Clover Crystal Necklace",
+    "category": "Necklaces",
+    "price": 499,
+    "originalPrice": 699,
+    "description": "A delicate gold-tone necklace featuring a beautiful four-leaf clover-inspired pendant with a sparkling crystal centre. The elegant floral silhouette and fine chain create a refined, feminine look that is easy to style from everyday outfits to special occasions.\n\nDetails:\n• Design: Clover-inspired crystal pendant\n• Pendant: Clear crystal centre with gold-tone detailing\n• Style: Minimal, elegant & feminine\n• Finish: Gold-tone\n• Chain: Fine delicate chain\n• Suitable for: Everyday & occasion wear\n• Occasion: Brunches, dinners, celebrations & special occasions\n• Lightweight and easy to style",
+    "images": [
+      "/products/necklace/Golden Clover Crystal Necklace.webp",
+      "/products/necklace/Golden Clover Crystal Necklace_2.webp"
+    ],
+    "available": false,
+    "displayOrder": 29
+  },
+  {
+    "id": "GLY029",
+    "name": "Sunray Necklace",
+    "category": "Necklaces",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "A refined gold-tone necklace featuring an elegant sunray-inspired pendant, beautifully detailed with delicate radiating lines and a round turquoise-blue center accent. The graceful fan-shaped silhouette creates a sophisticated contemporary look, adding a subtle statement to any outfit.\n\nDetails:\n• Design: Sunray-inspired fan-shaped pendant\n• Detailing: Radiating line pattern with turquoise-blue center accent\n• Style: Contemporary & sophisticated\n• Finish: Gold-tone finish\n• Suitable for: Everyday wear & elevated styling\n• Occasion: Brunches, dinners, celebrations & special occasions",
+    "images": [
+      "/products/necklace/Golden Sunray Necklace.webp",
+      "/products/necklace/Golden Sunray Necklace_2.webp"
+    ],
+    "available": false,
+    "displayOrder": 30
+  },
+  {
+    "id": "GLY030",
+    "name": "Silver Flower Crystal Pendant Necklace",
+    "category": "Necklaces",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "A delicate silver-tone necklace featuring an elegant four-leaf clover-inspired pendant with a sparkling crystal centerpiece. ✨ \n\nThe intricate outline and brilliant stone detailing create a graceful, timeless look that adds a subtle touch of luxury to any outfit.\nDetails:\n• Design: Four-leaf clover-inspired pendant\n• Finish: Elegant silver-tone finish\n• Stone: Brilliant crystal centerpiece\n• Style: Minimal • Elegant • Sophisticated\n• Occasion: Everyday wear & special occasions\n• Lightweight & easy to style",
+    "images": [
+      "/products/necklace/Silver Flower Crystal Pendant Necklace.webp"
+    ],
+    "available": true,
+    "displayOrder": 31
+  },
+  {
+    "id": "GLY031",
+    "name": "Silver Crystal Heart Pendant Necklace",
+    "category": "Necklaces",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "A delicate silver-tone necklace featuring a charming heart-shaped pendant beautifully embellished with sparkling crystal-cut stones. ✨ \n\nThe classic heart design gives it a romantic and elegant appeal, perfect for adding a subtle touch of sparkle to any look.\n\nDetails:\n• Design: Heart-shaped pendant\n• Finish: Elegant silver-tone finish\n• Stones: Sparkling crystal-cut stones\n• Style: Romantic • Minimal • Elegant\n• Occasion: Everyday wear, gifting & special occasions\n• Lightweight & easy to style",
+    "images": [
+      "/products/necklace/Silver Crystal Heart Pendant Necklace.webp"
+    ],
+    "available": true,
+    "displayOrder": 32
+  },
+  {
+    "id": "GLY032",
+    "name": "Silver Butterfly Pendant Necklace",
+    "category": "Necklaces",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "A delicate silver-tone necklace featuring a beautifully detailed butterfly pendant adorned with sparkling crystal-cut stones. ✨ \n\nThe elegant butterfly design adds a graceful, feminine touch, while the fine chain keeps the look lightweight and effortlessly stylish.\nDetails:\n• Design: Butterfly pendant\n• Finish: Elegant silver-tone finish\n• Stones: Sparkling crystal-cut stones\n• Style: Minimal • Elegant • Feminine\n• Occasion: Everyday wear & special occasions\n• Lightweight & easy to style",
+    "images": [
+      "/products/necklace/Silver Butterfly Pendant Necklace.webp"
+    ],
+    "available": true,
+    "displayOrder": 33
+  },
+  {
+    "id": "GLY033",
+    "name": "Golden Crystal Heart Pendant",
+    "category": "Necklaces",
+    "price": 449,
+    "originalPrice": 699,
+    "description": "A delicate gold-tone necklace featuring a sparkling crystal-encrusted design that adds just the right touch of elegance. Its fine chain and refined detailing make it perfect for everyday wear, date nights, parties, and special occasions.\n\n• ✨ Elegant crystal detailing\n• 💛 Gold-tone finish\n• 🌸 Lightweight & delicate\n• 👗 Easy to style with both western & traditional outfits\n• 🎁 Perfect for gifting",
+    "images": [
+      "/products/necklace/Golden Crystal Heart Pendant.webp"
+    ],
+    "available": true,
+    "displayOrder": 34
+  }
+]

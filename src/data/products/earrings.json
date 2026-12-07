@@ -1,0 +1,86 @@
+[
+  {
+    "id": "GLY034",
+    "name": "Emerald Daisy Studs 🌸",
+    "category": "Earrings",
+    "price": 549,
+    "originalPrice": 799,
+    "description": "Add a touch of floral elegance to your everyday style. These beautiful golden flower studs, featuring a rich emerald-green centre stone, bring together a charming design and timeless sophistication. Perfect for elevating both everyday outfits and special occasions.\n\nElegant floral design\nBeautiful emerald-green centre stone\nLightweight and stylish\nPerfect for everyday & occasion wear",
+    "images": [
+      "/products/earrings/Golden Green Gemstone Flower Earrings.webp",
+      "/products/earrings/Elegant Gold Flower Earring Portrait.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 1
+  },
+  {
+    "id": "GLY016",
+    "name": "Heart Drop Earrings ✨",
+    "category": "Earrings",
+    "price": 549,
+    "originalPrice": 899,
+    "description": "Delicate Heart Drop Earrings ✨\n\nA timeless pair designed to add a soft, elegant touch to your everyday look. \n\nFeaturing a beautiful heart-shaped pendant with a warm gold finish, these earrings are perfect for both daily wear and special occasions.\n\n✨ Elegant heart design\n✨ Lightweight & comfortable\n✨ Premium gold-tone finish\n✨ Perfect for everyday & date-night looks\n✨ Anti-tarnish jewellery\n\nA little heart, a lot of elegance. 🤍",
+    "images": [
+      "/products/earrings/Golden Heart Drop Earrings_2_converted.webp",
+      "/products/earrings/Golden Heart Drop Earrings_converted.webp"
+    ],
+    "available": true,
+    "bestseller": true,
+    "displayOrder": 3
+  },
+  {
+    "id": "GLY015",
+    "name": "Blue Cloud Heart Drop Earrings 💙",
+    "category": "Earrings",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "A charming pair of gold-tone drop earrings featuring polished heart-shaped studs, delicate chain links, and soft blue-and-white marbled heart charms. Finished with a tiny gold-tone bead, these earrings add a playful yet elegant touch to your everyday look.\nDetails:\n• Design: Heart-shaped drop earrings\n• Colour: Gold-tone with blue-and-white marbled accents\n• Style: Cute, feminine & elegant\n• Occasion: Everyday wear, brunches & special outings\n• Finish: Glossy gold-tone with lightweight hanging charms",
+    "images": [
+      "/products/earrings/Blue Cloud Heart Drop Earrings_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 5
+  },
+  {
+    "id": "GLY010",
+    "name": "Celeste Crystal Drop Earrings",
+    "category": "Earrings",
+    "price": 549,
+    "originalPrice": 899,
+    "description": "Add a touch of effortless elegance to your look with our Celeste Crystal Drop Earrings. ✨\n\nFeaturing a delicate gold-tone bar adorned with sparkling crystals, finished with elegant round stone accents, these earrings bring the perfect balance of minimalism and glamour.\n\n♡ Elegant gold-tone finish\n♡ Sparkling crystal detailing\n♡ Perfect for everyday elegance and special occasions\n♡ A beautiful choice for gifting\n\nStyle: Minimal • Elegant • Timeless",
+    "images": [
+      "/products/earrings/Celeste Crystal Drop Earrings _converted.webp",
+      "/products/earrings/Celeste Crystal Drop Earrings_2_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 14
+  },
+  {
+    "id": "GLY017",
+    "name": "Orbit Drop Earrings",
+    "category": "Earrings",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "A charming pair of gold-tone drop earrings featuring polished round studs, textured circular hoops, delicate chain links, and smooth gold-tone bead drops. Designed with a graceful hanging silhouette, these earrings add an elegant yet stylish touch to your everyday look.\n\nDetails:\n• Design: Circular textured drop earrings\n• Colour: Gold-tone\n• Style: Elegant, feminine & versatile\n• Occasion: Everyday wear, brunches & special outings\n• Finish: Glossy gold-tone with textured hoop detailing and hanging beads",
+    "images": [
+      "/products/earrings/Golden Orbit Drop Earrings_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 18
+  },
+  {
+    "id": "GLY018",
+    "name": "Pearl Leaf Cascade Earrings",
+    "category": "Earrings",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "A graceful pair of statement drop earrings featuring textured gold-tone oval studs, sparkling crystal accents, and beautifully layered pearl-finish leaf charms. The delicate leaf detailing adds movement and a luxurious touch, while the warm gold finish creates an elegant, sophisticated look.\nDetails:\n\n• Design: Textured oval stud with cascading leaf charms\n• Accent: Clear crystal stone\n• Charm: Layered pearl-finish leaf detailing\n• Finish: Premium gold-tone\n• Style: Elegant • Statement • Feminine\n• Occasion: Parties, dinners, festive occasions & special events\n• Lightweight: Designed for comfortable wear",
+    "images": [
+      "/products/earrings/Pearl Leaf Cascade Earrings_converted.webp",
+      "/products/earrings/Pearl Leaf Cascade Earrings_2_converted.webp"
+    ],
+    "available": true,
+    "displayOrder": 19
+  }
+]

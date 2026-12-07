@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { useSeo } from "../hooks/useSeo";
 import { instagramGrid, promo, site, social, story } from "../config/site";
 import { categories } from "../data/categories";
-import { isSampleData, newArrivals } from "../data/products";
+import { newArrivals } from "../data/products";
 import Img from "../components/Img";
 import { imageUrl } from "../lib/utils";
 import DriftImage from "../components/DriftImage";
@@ -103,7 +103,7 @@ export default function Home() {
       {/* New arrivals */}
       <section className="container-x pt-28">
         <SectionHeading eyebrow="Just in" title="New Arrivals">
-          {isSampleData ? "Sample pieces shown for preview – add your real inventory in src/data/products.inventory.ts." : "Fresh from the GLYVORRA studio."}
+          Fresh from the GLYVORRA studio.
         </SectionHeading>
         <div className="mt-14 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-7">
           {arrivals.map((p, i) => (

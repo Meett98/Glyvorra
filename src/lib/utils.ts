@@ -35,7 +35,7 @@ const productUrl = (p: Product) => `${siteOrigin()}${withBase("/product/" + p.sl
 
 /** Short plain-text meta description from a product description. */
 export function productDescription(description: string, name: string): string {
-  const text = description.replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F•]/gu, "").replace(/\s+/g, " ").trim();
+  const text = description.replace(/\*\*/g, "").replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F•]/gu, "").replace(/\s+/g, " ").trim();
   const summary = text.length > 100 ? `${text.slice(0, 97).replace(/\s+\S*$/, "")}…` : text;
   return `${name} – ${summary} Shop at ${site.name}.`.slice(0, 200);
 }
@@ -47,7 +47,7 @@ export function productJsonLd(p: Product) {
     "@type": "Product",
     name: p.name,
     sku: p.id,
-    description: p.description.replace(/\s+/g, " ").trim(),
+    description: p.description.replace(/\*\*/g, "").replace(/\s+/g, " ").trim(),
     image: p.images.map(absolute),
     brand: { "@type": "Brand", name: site.name },
     category: p.category,
