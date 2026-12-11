@@ -1,5 +1,35 @@
 [
   {
+    "id": "GLY041",
+    "name": "Rosé Bloom Vine Kada",
+    "category": "Bangles & Kadas",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "Add a touch of floral elegance to your style with the **Rosé Bloom Vine Kada**. Featuring a beautiful oval pink centre stone, delicate leaf-inspired detailing adorned with sparkling clear stones, and an elegant gold-tone finish, this kada brings a graceful charm to your wrist.\n\nPerfect for festive celebrations, traditional occasions, and special outings, its nature-inspired design adds a feminine and sophisticated touch to every look.\n\n**Details:**\n- Design: Floral vine-inspired pattern\n- Centre Stone: Pink oval-cut stone\n- Accents: Clear leaf-shaped stones\n- Finish: Gold-tone\n- Style: Elegant & Feminine\n\nSize: Small",
+    "images": [
+      "/products/kada/Rosé Bloom Vine Kada.webp",
+      "/products/kada/Rosé Bloom Vine Kada_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 41
+  },
+  {
+    "id": "GLY040",
+    "name": "Geometric Luxe Gold Kada",
+    "category": "Bangles & Kadas",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "Add a touch of modern elegance with our Geometric Luxe Gold Kada. Featuring a striking arrangement of geometric gold links and delicate sparkling accents, this kada blends contemporary design with timeless sophistication. Its statement detailing makes it perfect for festive occasions, celebrations, and elegant everyday styling.\n\nSize: Small\n\nA beautiful choice for women who love distinctive jewellery with a refined, luxurious appeal.",
+    "images": [
+      "/products/kada/Geometric Luxe Gold Kada.webp",
+      "/products/kada/Geometric Luxe Gold Kada_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 40
+  },
+  {
     "id": "GLY014",
     "name": "Floral Charm Kada",
     "category": "Bangles & Kadas",
