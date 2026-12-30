@@ -151,5 +151,20 @@
     ],
     "available": true,
     "displayOrder": 34
+  },
+   {
+    "id": "GLY042",
+    "name": "Ovelle Pendant",
+    "category": "Necklaces",
+    "price": 549,
+    "originalPrice": 899,
+    "description": "Add a touch of effortless elegance to your everyday style with our **Ovelle Necklace**. Featuring a delicate gold-tone chain paired with a beautifully crafted layered oval pendant, this necklace brings a perfect blend of simplicity and sophistication.\n\nIts minimal yet eye-catching design makes it an ideal accessory for every occasion. Whether you're dressing up for a special event or keeping it casual, Ovelle effortlessly complements your look.\n\n**Why You'll Love It:**\n\n- Elegant and minimal oval pendant design\n- Beautiful gold-tone finish\n- Lightweight and comfortable for everyday wear\n- Perfect for casual, western and traditional outfits\n- Easy to style alone or with layered necklaces\n**A timeless little detail that makes every outfit feel special.** 💛",
+    "images": [
+      "/products/necklace/Ovelle_Pendant.webp",
+      "/products/necklace/Ovelle_Pendant_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 1
   }
 ]
