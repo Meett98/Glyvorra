@@ -1,5 +1,20 @@
 [
   {
+    "id": "GLY043",
+    "name": "Roselle Crystal Huggie Earrings",
+    "category": "Earrings",
+    "price": 399,
+    "originalPrice": 649,
+    "description": "Add a touch of timeless elegance to your jewellery collection with our Roselle Crystal Huggie Earrings. Featuring a beautiful rose-gold finish with multiple rows of delicate sparkling stones, these huggie hoops bring the perfect balance of sophistication and glamour.\n\nTheir elegant design makes them a lovely choice for everyday styling as well as special occasions. Whether you're heading to work, enjoying a coffee date, or dressing up for an evening out, Roselle adds a graceful sparkle to every look.\n\nProduct Highlights:\n• Elegant rose-gold finish\n• Beautiful multi-row sparkling stone detailing\n• Stylish and timeless huggie hoop design\n• Perfect for casual wear and special occasions\n• Easy to pair with both western and traditional outfits",
+    "images": [
+      "/products/earrings/Roselle Crystal Huggie Earrings.webp",
+      "/products/earrings/Roselle Crystal Huggie Earrings_2.webp"
+    ],
+    "available": true,
+    "newArrival": true,
+    "displayOrder": 2
+  },
+  {
     "id": "GLY034",
     "name": "Emerald Daisy Studs 🌸",
     "category": "Earrings",
